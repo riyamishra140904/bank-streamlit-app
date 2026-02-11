@@ -1,0 +1,42 @@
+[
+    {
+        "name": "riya",
+        "age": 21,
+        "email": "riya@gmail.com",
+        "pin": 1234,
+        "accountNo": "1234",
+        "balance": 0
+    },
+    {
+        "name": "Riya Mishra",
+        "age": 47,
+        "email": "s@gmail.com",
+        "pin": 4321,
+        "accountNo": "#S26n9c",
+        "balance": 8000
+    },
+    {
+        "name": "Sandhya Mishra",
+        "age": 26,
+        "email": "s@gmail.com",
+        "pin": 7777,
+        "accountNo": "YP7BSW91",
+        "balance": 0
+    },
+    {
+        "name": "baby mishra",
+        "age": 23,
+        "email": "b@gmail.com",
+        "pin": 5555,
+        "accountNo": "W39Q6QQ4",
+        "balance": 0
+    },
+    {
+        "name": "Surendra Nath Pathak",
+        "age": 35,
+        "email": "ss@gmail.com",
+        "pin": 9999,
+        "accountNo": "RNLI62IH",
+        "balance": 5000
+    }
+]
