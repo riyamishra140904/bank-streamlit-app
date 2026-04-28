@@ -1,6 +1,7 @@
 # 🏦 Bank Management System (Streamlit)
 
-A simple Bank Management System built using **Python**, **OOP**, and **Streamlit**.
+This is a simple bank management system built using Python and Streamlit.
+It allows users to manage basic banking operations through a web interface.
 
 ## 🚀 Features
 - Create Bank Account
@@ -19,3 +20,4 @@ A simple Bank Management System built using **Python**, **OOP**, and **Streamlit
 ```bash
 pip install streamlit
 streamlit run app.py
+
